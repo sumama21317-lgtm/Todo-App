@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Todo App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Todo App</h1>
+        <p>Manage your daily tasks</p>
+
+        <form id="todoForm">
+            <input type="text" id="title" placeholder="Task Title" required>
+            <textarea id="description" placeholder="Task Description"></textarea>
+            <button type="submit">Add Task</button>
+        </form>
+
+        <div id="message"></div>
+        <div id="todoList"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
